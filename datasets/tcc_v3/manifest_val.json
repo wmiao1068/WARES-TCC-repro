@@ -1,0 +1,151 @@
+{
+ "schema": "tcc-v3",
+ "split": "val",
+ "generator_archive_sha256": "a30ca4dc8788e1de1d6ebd7ac8c44096a961a963a398f3ea484208e5962293e3",
+ "records": [
+  {
+   "record_id": "cybershake50-2026112000000",
+   "family": "CyberShake",
+   "split": "val",
+   "requested_size": 50,
+   "task_count": 50,
+   "edge_count": 92,
+   "generator_seed": 2026112000000,
+   "dax_path": "val/CyberShake/cybershake50-2026112000000.xml",
+   "sha256": "664ac784d1e3f870845453c07d9c00a9a4f985a2ecacff4c3d532652744ae168",
+   "body_sha256": "a2d812525f147af67fb1279e78241d4ad5b2b5e24c436cd2948660996c3aaa03"
+  },
+  {
+   "record_id": "cybershake100-2026112000100",
+   "family": "CyberShake",
+   "split": "val",
+   "requested_size": 100,
+   "task_count": 100,
+   "edge_count": 192,
+   "generator_seed": 2026112000100,
+   "dax_path": "val/CyberShake/cybershake100-2026112000100.xml",
+   "sha256": "4681ae567b88f61262663f82a026b5fdc68922d22abc0631f023a35f5b639f2d",
+   "body_sha256": "2b4c58fa2d546a20028da2102d7c6300c8b09f3cae85c89a0cd12a5032e308a7"
+  },
+  {
+   "record_id": "cybershake200-2026112000200",
+   "family": "CyberShake",
+   "split": "val",
+   "requested_size": 200,
+   "task_count": 200,
+   "edge_count": 392,
+   "generator_seed": 2026112000200,
+   "dax_path": "val/CyberShake/cybershake200-2026112000200.xml",
+   "sha256": "343d369ad0446849cf65bfa35e47e892e0dd9816e665962b4fbfacbbb4fedce3",
+   "body_sha256": "9a37e1711f3784ad054cf861c670f0ebbe54770de9369a333b11016e6eb38aaa"
+  },
+  {
+   "record_id": "montage50-2026112001000",
+   "family": "Montage",
+   "split": "val",
+   "requested_size": 50,
+   "task_count": 50,
+   "edge_count": 107,
+   "generator_seed": 2026112001000,
+   "dax_path": "val/Montage/montage50-2026112001000.xml",
+   "sha256": "1e5d1e1f9304eb1352f4f58eecb3b081a119705d9d918d806b79e4a2c4f8b96a",
+   "body_sha256": "b6ec4d621cabe9ed27f81ad35dfb8c476be3f209585296ba62aa2c9285e427ee"
+  },
+  {
+   "record_id": "montage100-2026112001100",
+   "family": "Montage",
+   "split": "val",
+   "requested_size": 100,
+   "task_count": 100,
+   "edge_count": 237,
+   "generator_seed": 2026112001100,
+   "dax_path": "val/Montage/montage100-2026112001100.xml",
+   "sha256": "56d29eaf755067823c214c737fb5613a5e6c67c59880128d6f8de7ecc9ff958b",
+   "body_sha256": "20765bf0dae42ccba88f49e02818d131a4fd7b7d55c932a58573a409621210ad"
+  },
+  {
+   "record_id": "montage200-2026112001200",
+   "family": "Montage",
+   "split": "val",
+   "requested_size": 200,
+   "task_count": 200,
+   "edge_count": 486,
+   "generator_seed": 2026112001200,
+   "dax_path": "val/Montage/montage200-2026112001200.xml",
+   "sha256": "aed1379b8bc410ba656a6e5da3b783f21bf537811c9a393ce8b6f07514043360",
+   "body_sha256": "6dd5688a7f6d3347cb3c131ac25ea1dd08f00e7b7a06e160e2b9bf5ed4fdf098"
+  },
+  {
+   "record_id": "epigenomics50-2026112002000",
+   "family": "Epigenomics",
+   "split": "val",
+   "requested_size": 50,
+   "task_count": 47,
+   "edge_count": 54,
+   "generator_seed": 2026112002000,
+   "dax_path": "val/Epigenomics/epigenomics50-2026112002000.xml",
+   "sha256": "e99cf18dea583b56fc89741ab126571c1fa67cd8b5ce800287fc19884b565b21",
+   "body_sha256": "677e558a48c7ebd2e0fe06004e4fd585a3c6372f91f5cde3196059c549032720"
+  },
+  {
+   "record_id": "epigenomics100-2026112002100",
+   "family": "Epigenomics",
+   "split": "val",
+   "requested_size": 100,
+   "task_count": 100,
+   "edge_count": 122,
+   "generator_seed": 2026112002100,
+   "dax_path": "val/Epigenomics/epigenomics100-2026112002100.xml",
+   "sha256": "43ee68d43b9aa620a435fdedde9e91b1a25f78f5c99ab4fc07ed77ca23f0c6b5",
+   "body_sha256": "3b5748253fb6e0439357423cb97a37701abe7e00068b4c629765fe2d9135687b"
+  },
+  {
+   "record_id": "epigenomics200-2026112002200",
+   "family": "Epigenomics",
+   "split": "val",
+   "requested_size": 200,
+   "task_count": 199,
+   "edge_count": 244,
+   "generator_seed": 2026112002200,
+   "dax_path": "val/Epigenomics/epigenomics200-2026112002200.xml",
+   "sha256": "992b6c23f5b2535d07f8119bacc4232054b103fc5eed37bacaa0dcaad421bc6c",
+   "body_sha256": "6c71481cb03628cd9de85642b5c53cad69713672e0e247a7119c18d7a5937eff"
+  },
+  {
+   "record_id": "inspiral50-2026112003000",
+   "family": "Inspiral",
+   "split": "val",
+   "requested_size": 50,
+   "task_count": 50,
+   "edge_count": 60,
+   "generator_seed": 2026112003000,
+   "dax_path": "val/Inspiral/inspiral50-2026112003000.xml",
+   "sha256": "46a7db7d2696412ce4f5cafcea399da0ef4ddbe39c4776a252b363d770a83d22",
+   "body_sha256": "6b065e25e07e294b34f81404957406d8ee843727274cfc3b59956c0c3511743d"
+  },
+  {
+   "record_id": "inspiral100-2026112003100",
+   "family": "Inspiral",
+   "split": "val",
+   "requested_size": 100,
+   "task_count": 100,
+   "edge_count": 123,
+   "generator_seed": 2026112003100,
+   "dax_path": "val/Inspiral/inspiral100-2026112003100.xml",
+   "sha256": "b87ca1b35b0c94009cfceb668743ddcaf9f9b2235ac9a68de2db80a4f249cad9",
+   "body_sha256": "015ce10ef96ba2966989cbc544e6cf3b5ca71ceb18b3711deffcebe73834c20b"
+  },
+  {
+   "record_id": "inspiral200-2026112003200",
+   "family": "Inspiral",
+   "split": "val",
+   "requested_size": 200,
+   "task_count": 200,
+   "edge_count": 250,
+   "generator_seed": 2026112003200,
+   "dax_path": "val/Inspiral/inspiral200-2026112003200.xml",
+   "sha256": "96071430619a94c88a145fd2c67ea82147efc3503fc30397c409ed537efc8bfa",
+   "body_sha256": "14d9d3d4458b0d7ce0e1d1db3151c4a832968aa2d9be39842c8c789a5c43e99c"
+  }
+ ]
+}

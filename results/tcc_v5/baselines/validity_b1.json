@@ -1,0 +1,69 @@
+{
+ "validity": {
+  "rmoheft10": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "heft": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "pacm": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "a2_nocache": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "pool_es80": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "a3_ppo": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "a3_ppo_dev": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  }
+ },
+ "all_zero": true,
+ "sec": 1100.5379331111908
+}

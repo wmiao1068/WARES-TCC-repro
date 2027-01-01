@@ -1,0 +1,60 @@
+{
+ "validity": {
+  "goodrl_s0": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "goodrl_s1": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "goodrl_s2": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "gates_s0": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "gates_s1": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  },
+  "gates_s2": {
+   "runs": 84,
+   "prec": 0,
+   "overlap": 0,
+   "arr": 0,
+   "dur": 0,
+   "nan": 0,
+   "cache_mismatch": 0
+  }
+ },
+ "all_zero": true,
+ "sec": 574.2183637619019
+}

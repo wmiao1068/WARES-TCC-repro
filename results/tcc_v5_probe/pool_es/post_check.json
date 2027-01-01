@@ -1,0 +1,183 @@
+{
+ "validity": {
+  "prec": 0,
+  "overlap": 0,
+  "arr": 0,
+  "dur": 0,
+  "nan": 0
+ },
+ "oracle_es_fifo": {
+  "dev_mix": {
+   "es": 2.145647080203124,
+   "fifo": 3.094963655746241,
+   "oracle": 1.914019504219204,
+   "oracle_vs_es": 10.795231803078831,
+   "es_loses": 12,
+   "load_lose": 0.510342091003921,
+   "load_win": 0.6323084951312928,
+   "fifo_cost_lose": 1.4462401660868227,
+   "fifo_cost_win": 4.74368714540566,
+   "loss_share_of_es_total": 0.10795231803078818
+  },
+  "dev_mix_m32": {
+   "es": 2.549945555505035,
+   "fifo": 4.069846957262955,
+   "oracle": 2.45732802863067,
+   "oracle_vs_es": 3.632137426401705,
+   "es_loses": 6,
+   "load_lose": 0.5354522742610729,
+   "load_win": 0.6770360101332961,
+   "fifo_cost_lose": 1.7754214092261857,
+   "fifo_cost_win": 5.217059731281339,
+   "loss_share_of_es_total": 0.03632137426401709
+  },
+  "val40": {
+   "es": 2.081803976888329,
+   "fifo": 3.378629123638038,
+   "oracle": 1.977023144888281,
+   "oracle_vs_es": 5.033174744754987,
+   "es_loses": 9,
+   "load_lose": 0.5228235948512013,
+   "load_win": 0.7124343927510991,
+   "fifo_cost_lose": 1.6186570136507739,
+   "fifo_cost_win": 5.138601233625302,
+   "loss_share_of_es_total": 0.05033174744754989
+  },
+  "valm32": {
+   "es": 2.601327715302359,
+   "fifo": 4.215919257249734,
+   "oracle": 2.4608330921616686,
+   "oracle_vs_es": 5.4008813389496595,
+   "es_loses": 5,
+   "load_lose": 0.4771641375752681,
+   "load_win": 0.6716539385034126,
+   "fifo_cost_lose": 1.6086037341562527,
+   "fifo_cost_win": 5.218732919977996,
+   "loss_share_of_es_total": 0.054008813389496486
+  }
+ },
+ "tuned": {
+  "dev_mix": {
+   "fifo_evict": {
+    "method": "fifo_evict_k0.5_l2.0",
+    "cost": 2.938927909520341,
+    "viol": 0.3072916666666667,
+    "cold": 0.14041887087620988,
+    "E_rel": 3.136300499594917,
+    "es_vs_pct": 26.992184011981678,
+    "es_wins": 14,
+    "p": 0.2405325174331665,
+    "n": 24,
+    "best_on_this_suite": "fifo_evict_k0.5_l2.0",
+    "best_on_this_suite_cost": 2.938927909520341
+   },
+   "pool_joint": {
+    "method": "pool_joint_k0.5_l4.0",
+    "cost": 2.458355883988602,
+    "viol": 0.3151041666666667,
+    "cold": 0.4154871497439012,
+    "E_rel": 3.684420720256037,
+    "es_vs_pct": 12.720241435431156,
+    "es_wins": 21,
+    "p": 0.0006498098373413086,
+    "n": 24,
+    "best_on_this_suite": "pool_joint_k0.5_l4.0",
+    "best_on_this_suite_cost": 2.458355883988602
+   }
+  },
+  "dev_mix_m32": {
+   "fifo_evict": {
+    "method": "fifo_evict_k0.3_l4.0",
+    "cost": 3.808248520890907,
+    "viol": 0.4357638888888889,
+    "cold": 0.14982601755313485,
+    "E_rel": 2.9502285686017595,
+    "es_vs_pct": 33.04151392649929,
+    "es_wins": 12,
+    "p": 0.01593017578125,
+    "n": 18,
+    "best_on_this_suite": "fifo_evict_k0.3_l4.0",
+    "best_on_this_suite_cost": 3.808248520890907
+   },
+   "pool_joint": {
+    "method": "pool_joint_k0.3_l2.0",
+    "cost": 3.2306865963750937,
+    "viol": 0.5295138888888888,
+    "cold": 0.5208336427618302,
+    "E_rel": 3.787601529064511,
+    "es_vs_pct": 21.07109496891052,
+    "es_wins": 18,
+    "p": 7.62939453125e-06,
+    "n": 18,
+    "best_on_this_suite": "pool_joint_k0.3_l2.0",
+    "best_on_this_suite_cost": 3.2306865963750937
+   }
+  },
+  "val40": {
+   "fifo_evict": {
+    "method": "fifo_evict_k0.5_l2.0",
+    "cost": 3.45097236637893,
+    "viol": 0.3576388888888889,
+    "cold": 0.1390282521175607,
+    "E_rel": 3.1678981427752437,
+    "es_vs_pct": 39.674858101725555,
+    "es_wins": 14,
+    "p": 0.0076904296875,
+    "n": 18,
+    "best_on_this_suite": "fifo_evict_k0.7_l1.0",
+    "best_on_this_suite_cost": 3.378629123638038
+   },
+   "pool_joint": {
+    "method": "pool_joint_k0.5_l4.0",
+    "cost": 2.3193317979762202,
+    "viol": 0.3020833333333333,
+    "cold": 0.4032887284146453,
+    "E_rel": 3.71922203890742,
+    "es_vs_pct": 10.241217806574754,
+    "es_wins": 16,
+    "p": 0.00025177001953125,
+    "n": 18,
+    "best_on_this_suite": "pool_joint_k0.5_l4.0",
+    "best_on_this_suite_cost": 2.3193317979762202
+   }
+  },
+  "valm32": {
+   "fifo_evict": {
+    "method": "fifo_evict_k0.3_l4.0",
+    "cost": 4.259153638660087,
+    "viol": 0.4913194444444444,
+    "cold": 0.1452541920578764,
+    "E_rel": 2.97577258841921,
+    "es_vs_pct": 38.923834733495866,
+    "es_wins": 14,
+    "p": 0.0047454833984375,
+    "n": 18,
+    "best_on_this_suite": "fifo_evict_k0.3_l2.0",
+    "best_on_this_suite_cost": 4.178972432997817
+   },
+   "pool_joint": {
+    "method": "pool_joint_k0.3_l2.0",
+    "cost": 3.2286824034153874,
+    "viol": 0.5208333333333334,
+    "cold": 0.5174011104207898,
+    "E_rel": 3.7631121558005396,
+    "es_vs_pct": 19.4306720118831,
+    "es_wins": 18,
+    "p": 7.62939453125e-06,
+    "n": 18,
+    "best_on_this_suite": "pool_joint_k0.3_l1.0",
+    "best_on_this_suite_cost": 3.1931377733551733
+   }
+  }
+ },
+ "selected": {
+  "dev_mix": {
+   "fifo_evict": "fifo_evict_k0.5_l2.0",
+   "pool_joint": "pool_joint_k0.5_l4.0"
+  },
+  "dev_mix_m32": {
+   "fifo_evict": "fifo_evict_k0.3_l4.0",
+   "pool_joint": "pool_joint_k0.3_l2.0"
+  }
+ }
+}

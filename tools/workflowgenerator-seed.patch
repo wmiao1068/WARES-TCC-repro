@@ -1,0 +1,14 @@
+--- a/src/simulation/generator/util/Misc.java
++++ b/src/simulation/generator/util/Misc.java
+@@ -13,7 +13,12 @@ public class Misc {
+     public static final int MAX_TRIES = 100;
+     
+     static {
+-        random = new Random();
++        String seed = System.getProperty("workflow.seed");
++        if (seed == null) {
++            random = new Random();
++        } else {
++            random = new Random(Long.parseLong(seed));
++        }
+     }

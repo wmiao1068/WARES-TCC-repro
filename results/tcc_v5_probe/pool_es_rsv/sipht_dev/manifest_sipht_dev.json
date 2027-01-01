@@ -1,0 +1,126 @@
+{
+ "schema": "tcc-v5-probe",
+ "split": "v5_dev_sipht",
+ "records": [
+  {
+   "record_id": "sipht50-2026112504000",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 50,
+   "task_count": 48,
+   "generator_seed": 2026112504000,
+   "dax_path": "SIPHT/sipht50-2026112504000.xml",
+   "sha256": "b82de1394a2c18c081e141704e90423d9bf5e4e5098d78c6ee02b386dd0ab2f6"
+  },
+  {
+   "record_id": "sipht50-2026112504001",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 50,
+   "task_count": 48,
+   "generator_seed": 2026112504001,
+   "dax_path": "SIPHT/sipht50-2026112504001.xml",
+   "sha256": "0820c7ef37c95b95eb34bb7a31c02c85bd23e8d734027493dbc614fada5ae31a"
+  },
+  {
+   "record_id": "sipht50-2026112504002",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 50,
+   "task_count": 48,
+   "generator_seed": 2026112504002,
+   "dax_path": "SIPHT/sipht50-2026112504002.xml",
+   "sha256": "e7931fdb38a9f6a2ffc0d6efab52562623dc69dbd604991ff616f03e6f905540"
+  },
+  {
+   "record_id": "sipht50-2026112504003",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 50,
+   "task_count": 48,
+   "generator_seed": 2026112504003,
+   "dax_path": "SIPHT/sipht50-2026112504003.xml",
+   "sha256": "096736f65d06af9f2f8839c23afd2215e1cd083cbf1141ca36fb66d20fa76841"
+  },
+  {
+   "record_id": "sipht100-2026112504100",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 100,
+   "task_count": 97,
+   "generator_seed": 2026112504100,
+   "dax_path": "SIPHT/sipht100-2026112504100.xml",
+   "sha256": "df63dbe5a96ca6bde041de30a63eb7cd2191ac9937433f69b1c0f64a6066301c"
+  },
+  {
+   "record_id": "sipht100-2026112504101",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 100,
+   "task_count": 97,
+   "generator_seed": 2026112504101,
+   "dax_path": "SIPHT/sipht100-2026112504101.xml",
+   "sha256": "484c48889406413adacaae50dfe3df973246fc93268746543373dae2b93a28e7"
+  },
+  {
+   "record_id": "sipht100-2026112504102",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 100,
+   "task_count": 97,
+   "generator_seed": 2026112504102,
+   "dax_path": "SIPHT/sipht100-2026112504102.xml",
+   "sha256": "a8636b06c84dd5e5400b422a2bd2a25142e82b6f0601590810399e96ea0357ac"
+  },
+  {
+   "record_id": "sipht100-2026112504103",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 100,
+   "task_count": 97,
+   "generator_seed": 2026112504103,
+   "dax_path": "SIPHT/sipht100-2026112504103.xml",
+   "sha256": "980c54006809d341de1538833e33b9e628b810600c3ff3dabb03a96941f011d4"
+  },
+  {
+   "record_id": "sipht200-2026112504200",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 200,
+   "task_count": 194,
+   "generator_seed": 2026112504200,
+   "dax_path": "SIPHT/sipht200-2026112504200.xml",
+   "sha256": "b5559d6eb7b4cd0f155d949415c298667cf704eea205fdfbe9fc2c595b118c5a"
+  },
+  {
+   "record_id": "sipht200-2026112504201",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 200,
+   "task_count": 194,
+   "generator_seed": 2026112504201,
+   "dax_path": "SIPHT/sipht200-2026112504201.xml",
+   "sha256": "33098c52b22d0dce38244c2f9ee499d827bfd482a2c6afb3cd83faab7659cee1"
+  },
+  {
+   "record_id": "sipht200-2026112504202",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 200,
+   "task_count": 194,
+   "generator_seed": 2026112504202,
+   "dax_path": "SIPHT/sipht200-2026112504202.xml",
+   "sha256": "708b145e20b449d106a303413045149ddb0b56a84a634a343c0ebb52a4b005a4"
+  },
+  {
+   "record_id": "sipht200-2026112504203",
+   "family": "SIPHT",
+   "split": "v5_dev_sipht",
+   "requested_size": 200,
+   "task_count": 194,
+   "generator_seed": 2026112504203,
+   "dax_path": "SIPHT/sipht200-2026112504203.xml",
+   "sha256": "3ed5244ba3aa3773f74accbc4945fa5a4df040edda392bda94af5d20b2a0222b"
+  }
+ ]
+}
